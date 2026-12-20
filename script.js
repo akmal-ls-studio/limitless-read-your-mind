@@ -125,7 +125,7 @@
     if (!btn) return;
 
     if (btn.getAttribute("data-answer") === "yes") {
-      answers.push(step + 1); // simpan nomor kartu
+      answers.push(step + 1);
     }
 
     step++;
@@ -144,7 +144,7 @@
     } else {
       Quiz.finish({
         number: guess,
-        message: "Kamu memikirkan angka " + guess + ", benar kan?",
+        message: "Kamu memikirkan angka " + guess + ", terkejut?",
       });
     }
   });
@@ -257,5 +257,5 @@
   }
 
   buildRing("ring-outer", ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"]);
-  buildRing("ring-inner", ["7", "3", "9", "1", "5", "0"]);
+  buildRing("ring-inner", ["7", "2", "9", "1", "5", "4"]);
 })();
